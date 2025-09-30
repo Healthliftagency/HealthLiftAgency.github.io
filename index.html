@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthLift Agency - Agencia SMMA para Nutricionistas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p1pV4EfgZ+z2aYjYz7bXyyN9xR3/VH6Ncd7Zq8I4eE+S0mF6hR4mUHu1CjB/jXJ0Wh5wVr2WgMLbR9x0y++O4A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Montserrat', sans-serif; line-height:1.6; color:#333; scroll-behavior:smooth; background:#f9f9f9;}
+a {text-decoration:none; color:inherit;}
+
+/* Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  background:white;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 20px;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style:none;
+  flex-wrap:wrap;
+}
+nav li {margin:0 15px;}
+nav a {color:#333; padding:20px 0; display:block; font-weight:600; transition:0.3s;}
+nav a:hover {color:#4CAF50;}
+
+/* Header / Hero */
+header {
+    background: url('https://images.pexels.com/photos/3184297/pexels-photo-3184297.jpeg?auto=compress&cs=tinysrgb&w=1080') no-repeat center center/cover;
+    color:white; text-align:center; padding:150px 20px; position:relative;
+}
+header::after {content:""; position:absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5);}
+header .content {position:relative; z-index:1; display:flex; flex-direction:column; align-items:center;}
+header h1 {font-size:3rem; margin-bottom:20px; opacity:0; transform:translateY(-50px); transition:all 1s ease; text-align:center;}
+header p {font-size:1.2rem; margin-bottom:30px; opacity:0; transform:translateY(-50px); transition:all 1s 0.3s ease; text-align:center;}
+header .btn {padding:15px 30px; background:#4CAF50; color:white; border-radius:50px; font-weight:600; transition:0.3s; opacity:0; transform:translateY(-50px);}
+header .btn:hover {background:#2E7D32; transform:scale(1.05);}
+
+/* Secciones */
+section {padding:80px 20px; max-width:1200px; margin:auto; opacity:0; transform:translateY(50px); transition:all 0.8s ease;}
+section.visible {opacity:1; transform:translateY(0);}
+section h2 {font-size:2rem; color:#2E7D32; margin-bottom:20px; position:relative;}
+section h2::after {content:''; width:60px; height:4px; background:#4CAF50; display:block; margin-top:5px; border-radius:2px;}
+
+/* Cards / Paquetes */
+.cards {display:grid; grid-template-columns:1fr; gap:30px;}
+@media(min-width:768px){.cards {grid-template-columns:repeat(3,1fr);}}
+.card {background:white; border-radius:12px; padding:30px; box-shadow:0 10px 25px rgba(0,0,0,0.1); transition:0.5s; cursor:pointer;}
+.card:hover {transform:translateY(-10px) scale(1.03); box-shadow:0 15px 30px rgba(0,0,0,0.2);}
+.card h3 {color:#4CAF50; margin-bottom:15px; display:flex; align-items:center; transition:0.3s;}
+.card h3 i {margin-right:10px; color:#2E7D32;}
+.card ul {list-style: disc inside; margin-bottom:15px;}
+.card img {width:100%; border-radius:12px; margin-bottom:15px;}
+.card .btn {display:inline-block; padding:10px 25px; background:#4CAF50; color:white; border-radius:50px; font-weight:600; transition:0.3s;}
+.card .btn:hover {background:#2E7D32; transform:scale(1.05);}
+
+/* Ventajas */
+.ventajas ul {list-style: circle inside; margin-top:20px;}
+.ventajas li {margin-bottom:10px; font-size:1.1rem;}
+
+/* Formulario */
+form {display:flex; flex-direction:column; max-width:600px; margin:auto;}
+form input, form textarea {padding:15px; margin-bottom:15px; border-radius:8px; border:1px solid #ccc; font-size:1rem;}
+form button {padding:15px; background:#4CAF50; color:white; border:none; border-radius:50px; font-weight:600; cursor:pointer; transition:0.3s;}
+form button:hover {background:#2E7D32; transform:scale(1.05);}
+
+/* Footer */
+footer {text-align:center; padding:30px 20px; background:#333; color:white; margin-top:50px;}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="nav-container">
+    <ul>
+      <li><a href="#quienes-somos">Quiénes Somos</a></li>
+      <li><a href="#propuesta">Propuesta</a></li>
+      <li><a href="#paquetes">Paquetes</a></li>
+      <li><a href="#ventajas">Ventajas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="content">
+    <h1>Transformamos tu presencia digital en un flujo constante de pacientes premium</h1>
+    <p>Especialistas en marketing digital para nutricionistas</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+  </div>
+</header>
+
+<section id="quienes-somos">
+  <h2>Quiénes Somos</h2>
+  <p>Somos un equipo de especialistas en marketing digital apasionados por la nutrición. Comenzamos HealthLift Agency para ayudar a nutricionistas a atraer pacientes de alto valor de manera predecible y escalable.</p>
+  <img src="https://images.pexels.com/photos/3182786/pexels-photo-3182786.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Equipo HealthLift Agency trabajando juntos" loading="lazy">
+</section>
+
+<section id="propuesta">
+  <h2>Nuestra Propuesta de Valor</h2>
+  <p>Ayudamos a nutricionistas a atraer clientes de alto valor de manera predecible y escalable, combinando contenido educativo, campañas publicitarias efectivas y embudos de conversión que convierten seguidores en pacientes premium.</p>
+  <ul>
+    <li>Especialistas en nutricionistas</li>
+    <li>Resultados medibles</li>
+    <li>Servicios integrales</li>
+    <li>Modelos replicables para maximizar ingresos</li>
+  </ul>
+  <img src="https://images.pexels.com/photos/3184290/pexels-photo-3184290.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Estrategia digital para nutricionistas" loading="lazy">
+</section>
+
+<section id="paquetes">
+  <h2>Elige el Paquete Ideal para Tu Consulta</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Paquete Inicial" loading="lazy">
+      <h3><i class="fas fa-play-circle"></i>Sesión Gancho Inicial</h3>
+      <ul>
+        <li>Sesión de 30–45 min evaluando tu presencia digital</li>
+        <li>Mini-plan de acción para captar clientes potenciales</li>
+        <li>Mostrar cómo atraer leads calificados</li>
+      </ul>
+      <a href="#contacto" class="btn">Agendar Sesión</a>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Paquete Medio" loading="lazy">
+      <h3><i class="fas fa-rocket"></i>Paquete Medio Diferenciado</h3>
+      <ul>
+        <li>Paquete de 60 min + soporte inicial</li>
+        <li>Análisis de perfil y estrategia digital</li>
+        <li>Mini-plan personalizado para aumentar pacientes</li>
+      </ul>
+      <a href="#contacto" class="btn">Contratar Paquete</a>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/3184293/pexels-photo-3184293.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Paquete High-Ticket" loading="lazy">
+      <h3><i class="fas fa-crown"></i>Gestión Integral High-Ticket</h3>
+      <ul>
+        <li>Gestión completa de campañas publicitarias</li>
+        <li>Creación de embudos de venta y branding personal</li>
+        <li>Automatización y seguimiento de leads</li>
+        <li>Reportes mensuales con métricas de rendimiento</li>
+      </ul>
+      <a href="#contacto" class="btn">Contratar High-Ticket</a>
+    </div>
+  </div>
+</section>
+
+<section id="ventajas" class="ventajas">
+  <h2>Ventajas de Nuestro Nicho</h2>
+  <ul>
+    <li>Alta demanda de servicios de nutrición y bienestar</li>
+    <li>Poca competencia digital especializada</li>
+    <li>Ticket medio y high ticket atractivo</li>
+    <li>Escalabilidad y replicabilidad de campañas</li>
+    <li>Resultados medibles con ROI claro</li>
+    <li>Oportunidad de inbound marketing para captar citas</li>
+    <li>Flexibilidad geográfica con consultas online</li>
+    <li>Fidelización de clientes con planes a mediano/largo plazo</li>
+  </ul>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Si tienes dudas o quieres más información sobre nuestros servicios, contáctanos:</p>
+  <form onsubmit="alert('Gracias por tu mensaje. Nos pondremos en contacto pronto.'); return false;">
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+    <button type="submit">Enviar Mensaje</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 HealthLift Agency - Agencia SMMA para Nutricionistas. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+// Animación de aparición de secciones
+const elements = document.querySelectorAll('section, header h1, header p, header .btn');
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add('visible');}
+    });
+}, {threshold:0.2});
+elements.forEach((el,i)=>{
+    el.style.transitionDelay = `${i*0.2}s`;
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
